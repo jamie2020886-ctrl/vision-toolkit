@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "vision-toolkit"
 version = "0.1.0"
-description = "Lightweight Windows screen capture, layered overlay, ONNX detection decoding and multi-object tracking"
+description = "Lightweight Windows screen capture, layered overlay, ONNX detection decoding, multi-object tracking and process memory inspection"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
@@ -24,4 +24,4 @@ dml = ["onnxruntime-directml>=1.17"]
 dxgi = ["dxcam>=0.0.5"]
 
 [tool.setuptools]
-packages = ["vision_toolkit"]
+packages = ["vision_toolkit", "winmem"]
