@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vision-toolkit"
+version = "0.1.0"
+description = "Lightweight Windows screen capture, layered overlay, ONNX detection decoding and multi-object tracking"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "vision-toolkit contributors" }]
+keywords = ["onnx", "yolo", "object-detection", "tracking", "overlay", "gdi", "dxgi", "windows"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Graphics :: Capture :: Screen Capture",
+]
+dependencies = ["numpy>=1.24", "Pillow>=10.0"]
+
+[project.optional-dependencies]
+dml = ["onnxruntime-directml>=1.17"]
+dxgi = ["dxcam>=0.0.5"]
+
+[tool.setuptools]
+packages = ["vision_toolkit"]
